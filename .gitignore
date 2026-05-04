@@ -1,0 +1,25 @@
+# Backend (.NET)
+bin/
+obj/
+*.user
+*.suo
+*.sln.docstates
+.vs/
+.vscode/
+
+# Frontend (React)
+node_modules/
+npm-debug.log
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+build/
+dist/
